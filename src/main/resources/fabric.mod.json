@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "autofarm",
+	"version": "${version}",
+	"name": "AutoFarm",
+	"description": "Automatically replants crops after harvesting. Hold Shift to disable.",
+	"authors": [
+		"kacpixcrf"
+	],
+	"contact": {
+		"homepage": "https://noctium.xyz",
+		"sources": "https://github.com/kacpixcrf/AutoFarm"
+	},
+	"license": "PolyForm-Shield-1.0.0",
+	"icon": "assets/autofarm/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"pl.kacpixcrf.autofarm.AutoFarm"
+		],
+		"client": [
+			"pl.kacpixcrf.autofarm.AutoFarmClient"
+		],
+		"modmenu": [
+			"pl.kacpixcrf.autofarm.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"autofarm.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": ">=26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
